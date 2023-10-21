@@ -9,9 +9,8 @@
 + kotlin
 + mvvm patten
 + room, livedata, viewmodel, databinding, navigation
-+ retrofit, okhttp3, moshi
++ retrofit, okhttp3, moshi, coil
 + firebase, realtimedatabase
-+ coil
 + material design, dark mode
 + kakao maps api
 
