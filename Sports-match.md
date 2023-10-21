@@ -6,13 +6,13 @@
 + 기획부터 구현까지의 지식 습득
 
 ## 기술 스택
-+ kotlin
-+ mvvm patten
-+ room, livedata, viewmodel, databinding, navigation
-+ retrofit, okhttp3, moshi, coil
-+ firebase, realtimedatabase
-+ material design, dark mode
-+ kakao maps api
++ Kotlin
++ MVVM patten
++ Room, LiveData, ViewModel, DataBinding, Navigation
++ Retrofit, OkHttp3, Moshi, Coil
++ Firebase : realtimedatabase
++ Material Design
++ Kakao Maps API
 
 ## 기능 목록 (설명 보충 예정)
 + 지도 특정 위치에 마커(마커 선택시 요약정보 제공)
