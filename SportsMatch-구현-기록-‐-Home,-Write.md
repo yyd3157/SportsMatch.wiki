@@ -9,10 +9,7 @@
 + 그 외 구현 사항 진행 중 2023/11/05
 
 # 특이사항
-+ Hitl 적용중error: [Hilt]
-Unsupported metadata version. 
-Check that your Kotlin version is >= 1.0: java.lang.IllegalStateException: Unsupported metadata version. 
-Check that your Kotlin version is >= 1.0 에러 발생
++ Hitl 적용중error: [Hilt]Unsupported metadata version. Check that your Kotlin version is >= 1.0: java.lang.IllegalStateException: Unsupported metadata version. Check that your Kotlin version is >= 1.0 에러 발생
  + 사용하는 라이브러리와 gradle에서 사용하는 Hilt플러그인 버전을 맞춰주고, 플러그인으로 설치된 Kotlin 버전과 동일한 버전을 사용했지만 실패
    + https://heegs.tistory.com/126
 
