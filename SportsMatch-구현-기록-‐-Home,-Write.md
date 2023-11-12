@@ -6,7 +6,11 @@
 ### 1. 지도
 + Kakao Map API 이용, Map 불러오기
 + 검색시 질의어에서 인식된 지역의 리스트, 질의어에서 지역 정보를 제외한 키워드, 인식된 지역 리스트 중 현재 검색에 사용된 지역 정보를 추출해 검색된 데이터를 반환
-+ 그 외 구현 사항 진행 중 2023/11/05
++ 검색된 좌표 정보 마커로 표시, 마커 선택시 선택, 취소 버튼을 제공 선택시 해당 마커의 좌표와 정보가 전달
++ 일정 선택은 Date Picker Dialog 형태를 이용하여 선택
++ 카테고리 및 글 목적(type)선택은 Spinner의 DropDown을 이용하여 구현
++ 현재 유저 정보를 같이 저장하기 위해 적합한 데이터 클래스 생성(글내용 + 유저 + 장소)
++ 글 데이터 Firebase Realtimebase에 저장
 
 # 특이사항
 + Hitl 적용중error: [Hilt]Unsupported metadata version. Check that your Kotlin version is >= 1.0: java.lang.IllegalStateException: Unsupported metadata version. Check that your Kotlin version is >= 1.0 에러 발생
