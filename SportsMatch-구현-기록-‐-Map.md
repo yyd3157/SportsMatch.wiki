@@ -9,6 +9,8 @@
 + Maker 클릭 시 Dialog로 정보를 나타내고 선택 시 입력 
 
 # 특이사항
-+ 
-+ 
++ 카카오 맵 api 라이브러리 등록 후 addView가 선언되지 않은 문제 발생, 이미지 뷰를 RelativeLayout으로 변경 해결
++ 지도 화면 오류 발생, 카카오 맵 api는 avd에서 동작x, 실물 기기로 확인
++ 장소 검색 후 결과 값을 마커로 표현하고 재 검색시 오류발생 FATAL EXCEPTION: main Process: com.young.sportsmatch, PID: 2494 java.lang.IllegalStateException: The specified child already has a parent. You must call removeView() on the child's parent first.
+mapView.addPOIItem(marker)가 여러번 호출되어 문제 발생 검색 시 이전에 추가한 Maker들을 mapView에서 제거하여 문제해결
 + 
