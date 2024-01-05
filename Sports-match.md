@@ -8,9 +8,10 @@
 ## 기술 스택
 + Kotlin
 + MVVM patten
-+ Room, LiveData, ViewModel, DataBinding, Navigation
++ Hilt
++ Room, LiveData, Flow, ViewModel, DataBinding, Navigation
 + Retrofit, OkHttp3, Moshi, Coil
-+ Firebase : realtimedatabase
++ Firebase : Realtimedatabase, Storge 
 + Material Design
 + Kakao Maps API
 
