@@ -14,4 +14,4 @@ Ground Rule, 일정 관리 : https://docs.google.com/spreadsheets/d/1UOEiVBkLeI2
   
 주간 회고 : https://docs.google.com/spreadsheets/d/1UOEiVBkLeI2TW2MY4NYXL57knUaU-WWvD2SAqXkdt6Y/edit#gid=447502975  
   
-Daily Scrume : https://docs.google.com/spreadsheets/d/1UOEiVBkLeI2TW2MY4NYXL57knUaU-WWvD2SAqXkdt6Y/edit#gid=489132554  
+Daily Scrum : https://docs.google.com/spreadsheets/d/1UOEiVBkLeI2TW2MY4NYXL57knUaU-WWvD2SAqXkdt6Y/edit#gid=489132554  
