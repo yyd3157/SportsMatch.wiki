@@ -8,10 +8,10 @@
 + 지도 기능은 Kakao Maps API를 통해 구현되었습니다.  
   
 # 관련 링크
-Figma : https://www.figma.com/file/NLIjK8EF2QCIGKZPM01Wer/sports-match?type=design&node-id=8-285&mode=design&t=IYEFBK9531yfYNW0-0  
+[Figma](https://www.figma.com/file/NLIjK8EF2QCIGKZPM01Wer/sports-match?type=design&node-id=8-285&mode=design&t=IYEFBK9531yfYNW0-0) 
   
-Ground Rule, 일정 관리 : https://docs.google.com/spreadsheets/d/1UOEiVBkLeI2TW2MY4NYXL57knUaU-WWvD2SAqXkdt6Y/edit#gid=0  
+[Ground Rule, 일정 관리](https://docs.google.com/spreadsheets/d/1UOEiVBkLeI2TW2MY4NYXL57knUaU-WWvD2SAqXkdt6Y/edit#gid=0)   
   
-주간 회고 : https://docs.google.com/spreadsheets/d/1UOEiVBkLeI2TW2MY4NYXL57knUaU-WWvD2SAqXkdt6Y/edit#gid=447502975  
+[주간 회고](https://docs.google.com/spreadsheets/d/1UOEiVBkLeI2TW2MY4NYXL57knUaU-WWvD2SAqXkdt6Y/edit#gid=447502975)   
   
-Daily Scrum : https://docs.google.com/spreadsheets/d/1UOEiVBkLeI2TW2MY4NYXL57knUaU-WWvD2SAqXkdt6Y/edit#gid=489132554  
+[Daily Scrum](https://docs.google.com/spreadsheets/d/1UOEiVBkLeI2TW2MY4NYXL57knUaU-WWvD2SAqXkdt6Y/edit#gid=489132554)   
